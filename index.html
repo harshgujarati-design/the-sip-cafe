@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The Sip Cafe — coffee, coolers, frappes and little moments worth slowing down for.">
+  <meta name="theme-color" content="#3d211d">
+  <title>The Sip Cafe | Sip slow. Stay awhile.</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">GOOD COFFEE. GOOD MOOD. GREAT COMPANY.</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="The Sip Cafe home">
+      <span class="brand-mark">S</span><span>the sip<span class="brand-small"> CAFE</span></span>
+    </a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#story">Our Story</a><a href="#menu">Menu</a><a href="#gallery">Gallery</a><a href="#visit">Find Us</a>
+      <a class="nav-cta" href="#visit">Visit The Cafe <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <p class="eyebrow">A LITTLE PAUSE IN YOUR DAY</p>
+        <h1>Make time<br>for a <em>little sip.</em></h1>
+        <p class="hero-copy">From your first coffee of the day to that one-more-mocktail kind of evening — there's always a seat waiting for you.</p>
+        <div class="hero-actions"><a class="button button-light" href="#menu">Explore our menu <span>↗</span></a><a class="text-link" href="#story">Get to know us ↓</a></div>
+      </div>
+      <div class="hero-photo">
+        <img src="assets/signature-drinks.jpg" alt="Refreshing drinks served at The Sip Cafe">
+        <div class="photo-note"><span>☼</span><span>Made for<br>slow moments</span></div>
+      </div>
+      <div class="hero-stamp">SIP<br><span>HAPPY</span></div>
+    </section>
+
+    <section class="ticker" aria-label="Cafe highlights"><div>FRESHLY BREWED <b>✳</b> MADE WITH LOVE <b>✳</b> YOUR HAPPY PLACE <b>✳</b> FRESHLY BREWED <b>✳</b> MADE WITH LOVE <b>✳</b> YOUR HAPPY PLACE <b>✳</b></div></section>
+
+    <section class="intro section" id="story">
+      <div class="section-kicker">WELCOME TO THE SIP</div>
+      <div class="intro-grid">
+        <h2>More than coffee.<br><em>It's a feeling.</em></h2>
+        <div><p class="large-copy">A cosy corner for catch-ups, creative sparks, and doing absolutely nothing in particular.</p><p>At The Sip Cafe, every cup is an invitation to slow down. Come by for a familiar favourite, discover a new flavour, and make a moment out of the everyday.</p><a class="under-link" href="#visit">Come say hello <span>↗</span></a></div>
+      </div>
+    </section>
+
+    <section class="feature section">
+      <div class="feature-image"><img src="assets/signature-drinks.jpg" alt="Iced coffee and a bright citrus cooler"></div>
+      <div class="feature-copy"><div class="section-kicker">POURING GOOD VIBES</div><h2>Your usual,<br>or something <em>new?</em></h2><p>Rich coffee, creamy frappes, refreshing coolers and shakes worth sharing. Find the sip that feels like you.</p><a class="button button-dark" href="#menu">Find your favourite <span>↗</span></a></div>
+    </section>
+
+    <section class="menu-section section" id="menu">
+      <div class="menu-heading"><div><div class="section-kicker">A MENU FOR EVERY MOOD</div><h2>Take a look.<br><em>Take a sip.</em></h2></div><p>All prices are in ₹. Menu and prices shown are based on the reference menu shared for this demo.</p></div>
+      <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+        <button class="tab active" data-filter="all" role="tab" aria-selected="true">All</button>
+        <button class="tab" data-filter="coffee" role="tab" aria-selected="false">Coffee</button>
+        <button class="tab" data-filter="cold" role="tab" aria-selected="false">Cold drinks</button>
+        <button class="tab" data-filter="shakes" role="tab" aria-selected="false">Shakes</button>
+        <button class="tab" data-filter="refreshers" role="tab" aria-selected="false">Refreshers</button>
+      </div>
+      <div class="menu-grid" id="menuGrid">
+        <article class="menu-card" data-category="coffee"><div class="menu-card-top"><span>01 / WARM & COMFORTING</span><span>☕</span></div><h3>Hot Coffee</h3><ul>
+          <li><span>Espresso</span><b>120</b></li><li><span>Americano</span><b>160</b></li><li><span>Cappuccino</span><b>180</b></li><li><span>Macchiato</span><b>170</b></li><li><span>Hot Cafe Mocha</span><b>190</b></li><li><span>Cafe Latte</span><b>170</b></li><li><span>Flat White</span><b>180</b></li><li><span>Cortardo</span><b>180</b></li></ul><p class="menu-note">Add-on flavours +40 · Hazelnut, Caramel, Vanilla</p></article>
+        <article class="menu-card menu-card-dark" data-category="cold"><div class="menu-card-top"><span>02 / CHILLED FAVOURITES</span><span>❄</span></div><h3>Iced Latte</h3><ul>
+          <li><span>Classic Iced Latte</span><b>170</b></li><li><span>Hazelnut Iced Latte</span><b>190</b></li><li><span>Vanilla Iced Latte</span><b>190</b></li><li><span>Blue Butter Iced Latte</span><b>210</b></li><li><span>Nutella Iced Latte</span><b>250</b></li><li><span>Biscoff Iced Latte</span><b>250</b></li></ul><div class="card-bottom">COOL DOWN, SIP SLOW.</div></article>
+        <article class="menu-card" data-category="shakes"><div class="menu-card-top"><span>03 / THICK & DREAMY</span><span>♡</span></div><h3>Milk Shakes</h3><ul>
+          <li><span>Oreo Shake</span><b>260</b></li><li><span>Strawberry Shake</span><b>250</b></li><li><span>Kitkat Shake</span><b>260</b></li><li><span>Brownie Shake</span><b>270</b></li><li><span>Nutella Shake</span><b>280</b></li><li><span>Biscoff Shake</span><b>280</b></li><li><span>Ferrero Shake</span><b>290</b></li><li><span>Berry Biscoff Shake</span><b>280</b></li><li><span>Rose Shake</span><b>250</b></li></ul></article>
+        <article class="menu-card menu-card-photo" data-category="refreshers"><div class="menu-card-top"><span>04 / BRIGHT & BUBBLY</span><span>✳</span></div><h3>Mocktails</h3><ul>
+          <li><span>Classic Mint Mojito</span><b>190</b></li><li><span>Watermelon Mojito</span><b>210</b></li><li><span>Bluecuracao Mojito</span><b>210</b></li><li><span>Orange Mojito</span><b>210</b></li><li><span>Kiwi Orange Mojito</span><b>230</b></li><li><span>Strawberry Mojito</span><b>210</b></li><li><span>Berry Blast Mojito</span><b>230</b></li><li><span>Kiwi Basil Mojito</span><b>230</b></li><li><span>Pink Shine Mojito</span><b>240</b></li><li><span>Blue Peach Mojito</span><b>240</b></li><li><span>Redbull Mojito</span><b>280</b></li></ul></article>
+        <article class="menu-card" data-category="cold"><div class="menu-card-top"><span>05 / BLENDED BLISS</span><span>✺</span></div><h3>Frappe</h3><ul>
+          <li><span>Classic Frappe</span><b>210</b></li><li><span>Caramel Frappe</span><b>240</b></li><li><span>Irish Frappe</span><b>240</b></li><li><span>Mocha Frappe</span><b>250</b></li><li><span>Oreo Frappe</span><b>270</b></li><li><span>Hazelnut Frappe</span><b>240</b></li><li><span>Kitkat Frappe</span><b>270</b></li><li><span>Brownie Frappe</span><b>270</b></li><li><span>Biscoff Frappe</span><b>280</b></li><li><span>Signature Frappe</span><b>290</b></li></ul></article>
+        <article class="menu-card" data-category="refreshers"><div class="menu-card-top"><span>06 / FRESH PICKS</span><span>🍋</span></div><h3>Smoothies & Ice Tea</h3><ul>
+          <li><span>Blue Berry Smoothie</span><b>250</b></li><li><span>Kiwi Honey Smoothie</span><b>250</b></li><li><span>Strawberry Smoothie</span><b>250</b></li><li><span>Lemon Ice Tea</span><b>190</b></li><li><span>Peach Ice Tea</span><b>190</b></li><li><span>Green Apple Ice Tea</span><b>190</b></li><li><span>Black Current Ice Tea</span><b>190</b></li><li><span>Strawberry Ice Tea</span><b>190</b></li></ul></article>
+      </div>
+      <div class="menu-extra"><div><h3>And there's more to love...</h3><p>Caffeine Refreshers · Hot Chocolate · Seasonal Specials</p></div><a class="under-link" href="#gallery">See the vibe <span>↗</span></a></div>
+      <div class="menu-images"><img src="assets/beverages-menu-1.jpg" alt="The Sip Cafe beverage menu, coffee and frappes"><img src="assets/beverages-menu-2.jpg" alt="The Sip Cafe beverage menu, shakes and mocktails"></div>
+    </section>
+
+    <section class="quote-band"><p>“A good day starts<br>with a good <em>sip.</em>”</p><span>— THE SIP CAFE</span></section>
+
+    <section class="gallery section" id="gallery">
+      <div class="gallery-heading"><div><div class="section-kicker">A TASTE OF THE EXPERIENCE</div><h2>Little moments.<br><em>Lovely sips.</em></h2></div><p>Bring your people. Pick your drink. Make yourself at home.</p></div>
+      <div class="gallery-grid"><img class="gallery-main" src="assets/signature-drinks.jpg" alt="Cafe drinks on the table"><div class="gallery-tile"><span>GOOD<br>THINGS<br>BREW HERE.</span><b>THE SIP · EST. YOUR STORY</b></div></div>
+    </section>
+
+    <section class="visit section" id="visit">
+      <div class="visit-copy"><div class="section-kicker">YOUR TABLE IS WAITING</div><h2>Come for a sip.<br><em>Stay for a while.</em></h2><p>We'd love to have you over. Drop in, bring a friend, and let us pour you something lovely.</p><a class="button button-light" href="mailto:hello@thesipcafe.example?subject=Hello%20The%20Sip%20Cafe">Get in touch <span>↗</span></a></div>
+      <div class="visit-details"><div><span>FIND US</span><p>Address to be added<br><small>Update this demo with the cafe's location.</small></p></div><div><span>OPENING HOURS</span><p>Hours to be confirmed<br><small>Ask the cafe for current timings.</small></p></div><div><span>FOLLOW ALONG</span><p><a href="#" aria-label="Instagram placeholder">Instagram ↗</a><br><small>Add the cafe's social profile link.</small></p></div></div>
+    </section>
+  </main>
+  <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">S</span><span>the sip<span class="brand-small"> CAFE</span></span></a><span>© <span id="year"></span> The Sip Cafe. Demo website concept.</span><a href="#home">BACK TO TOP ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
